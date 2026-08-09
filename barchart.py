@@ -1,24 +1,24 @@
 import matplotlib.pyplot as plt
 
 # vertical bar chart 
-# categories=['A','B','C','D']
-# values=[2,3,5,9]
+categories=['A','B','C','D']
+values=[2,3,5,9]
 
-# plt.bar(categories,values)
-# plt.xlabel("Categories")
-# plt.ylabel("Values")
-# plt.title("vertical bar chart")
-# plt.show()
+plt.bar(categories,values)
+plt.xlabel("Categories")
+plt.ylabel("Values")
+plt.title("vertical bar chart")
+plt.show()
 
-# # horizontal bar chart
-# categories=['A','B','C','D']
-# values=[2,3,5,9]
+# horizontal bar chart
+categories=['A','B','C','D']
+values=[2,3,5,9]
 
-# plt.barh(categories,values)
-# plt.xlabel("Categories")
-# plt.ylabel("Values")
-# plt.title("horizontal bar chart")
-# plt.show()
+plt.barh(categories,values)
+plt.xlabel("Categories")
+plt.ylabel("Values")
+plt.title("horizontal bar chart")
+plt.show()
 
 # Customized Bar Chart
 names = ["Python", "Java", "C++", "JavaScript"]
@@ -72,7 +72,7 @@ plt.grid(axis="y", linestyle=":", alpha=0.5)
 # Marks bar ke upar
 for bar, mark in zip(bars, marks):
     plt.text(
-        bar.get_x() + bar.get_width() / 8,                       
+        bar.get_x() + bar.get_width() / 2,                       
         mark -20,
         str(mark),
         ha="center",
